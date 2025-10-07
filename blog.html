@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project 1</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://kit.fontawesome.com/d1eb190db2.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <!-- nav bare -->
+    <nav>
+        <img src="imagess/logo.svg" alt="">
+        <div class="navigation">
+            <ul>
+                <i id="menu-cls" class="fa-solid fa-x"></i>
+                <li><a  href="index.html">Home</a></li>
+                <li><a  href="about.html">About</a></li>
+                <li><a class="active" href="blog.html">Blog</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#" class="r">Join for free</a></li>
+            </ul>
+            <img id="menu-btn" src="imagess/menu.png" alt="">
+        </div>
+    </nav>
+
+    <!-- home -->
+    <section id="abt-home">
+        <h2>
+            <span> <h2>Blog</h2> </span> 
+        </h2>
+    </section>
+    
+    <section id="container">
+        <div class="zn-2">
+            <div class="bx1">
+                <img src="imagess/b1.jpg" alt="">
+                <h6>Learn Web Development in The Easiest Way</h6>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Rem aperiam esse vel 
+                    cumque accusamus ipsum alias expedita deleniti recusandae sapiente.
+                </p>
+                <a href="#" class="blue">Read More</a>
+            </div>
+            <div class="bx1">
+                <img src="imagess/b2.jpg" alt="">
+                <h6>Learn Web Development in The Easiest Way</h6>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Rem aperiam esse vel 
+                    cumque accusamus ipsum alias expedita deleniti recusandae sapiente.
+                </p>
+                <a href="#" class="blue">Read More</a>
+            </div>
+            <div class="bx1">
+                <img src="imagess/b3.jpg" alt="">
+                <h6>Learn Web Development in The Easiest Way</h6>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Rem aperiam esse vel 
+                    cumque accusamus ipsum alias expedita deleniti recusandae sapiente.
+                </p>
+                <a href="#" class="blue">Read More</a>
+            </div>
+            <div class="bx1">
+                <img src="imagess/b4.png" alt="">
+                <h6>Learn Web Development in The Easiest Way</h6>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Rem aperiam esse vel 
+                    cumque accusamus ipsum alias expedita deleniti recusandae sapiente.
+                </p>
+                <a href="#" class="blue">Read More</a>
+            </div>
+        </div>
+        <div class="categorie">
+            <h2>Categories</h2>
+            <hr>
+            <a href="#">Web Development</a>
+            <hr>
+            <a href="#">Web Design</a>
+            <hr>
+            <a href="#">App Development</a>
+            <hr>
+            <a href="#">Frontend Web</a>
+            <hr>
+            <a href="#">Python Programming</a>
+            <hr>
+            <a href="#">Javascript hacks</a>
+        </div>
+    </section>
+
+    
+    <!-- footer -->
+       <footer>
+        <div class="footer-col">
+            <h3>Top Products</h3>
+            <li>Manage Reputation</li>
+            <li>Power Tools</li>
+            <li>Managed Websites</li>
+            <li>Marketing Servicces</li>
+        </div>
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <li>Jobs</li>
+            <li>Brand Assets</li>
+            <li>Investor Relations</li>
+            <li>Terms of Service</li>
+        </div>
+        <div class="footer-col">
+            <h3>Quick Features</h3>
+            <li>Jobs</li>
+            <li>Brand Assets</li>
+            <li>Investor Relations</li>
+            <li>Terms of Service</li>
+        </div>
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Guides</li>
+            <li>Research</li>
+            <li>Experts</li>
+            <li>Marketing Service</li>
+        </div>
+
+        <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p>You Can Trust Us. We Only Send Promos Offers</p>
+            <div class="subscrib">
+                <input type="text" placeholder="Your Email Adress">
+                <a href="#" class="yellow">SUBSCRIBE</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>Copyright ©2025 All Right Reserved  |  Made By Ayman_bhg AKA HIMSKI ;)</p>
+            <div class="pro-links">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+       </footer>
+    
+       <script>
+            $('#menu-btn'.click(function(){
+                $('nav .navigation ul').addClass('active')
+            }));
+            $('#menu-close'.click(function(){
+                $('nav .navigation ul').removeClass('active')
+            }))
+
+       </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
